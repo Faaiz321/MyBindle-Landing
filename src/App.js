@@ -1,25 +1,24 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react';
+import Header from './components/Header';
+import HeroSection from './components/HeroSection';
+import FeaturesSection from './components/FeaturesSection';
+import ClickFeaturesSection from './components/ClickFeaturesSection';
+import HowToInstallSection from './components/HowToInstallSection';
+import CtaDonateSection from './components/CtaDonateSection';
+import TestimonialsSection from './components/TestimonialsSection';
+import FinalCtaSection from './components/FinalCtaSection';
 
-function App() {
+export default function MyBindleLanding() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="min-h-screen bg-white">
+      <Header />
+      <HeroSection />
+      <FeaturesSection />
+      <ClickFeaturesSection />
+      <HowToInstallSection />
+      <CtaDonateSection />
+      <TestimonialsSection />
+      <FinalCtaSection />
     </div>
   );
 }
-
-export default App;
